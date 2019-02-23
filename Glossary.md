@@ -55,6 +55,7 @@ Suggestion on words and terms:
 | framework | إطار عمل |
 | passing | تمرير |
 | user | مستخدم |
+| form | استمارة |
 
 
 
