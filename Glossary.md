@@ -9,7 +9,7 @@
 
 
 # Common Translations
-* Use the translated term but put the English term in parentheses. For ex: <span dir="rtl">كائن (Component) </span>
+* Use the translated term but put the English term in parentheses. For ex: <span dir="rtl">مكوّن (Component) </span>
 * In titles use the translated terms. For ex: <span dir="rtl">تصيير العناصر (Rendering Elements)
  </span>
 
@@ -22,14 +22,14 @@ Suggestion on words and terms:
 | browser | متصفح |
 | class | صنف |
 | context | السياق |
-| component | كائن |
-| controlled component | كائن مضبوط |
-| uncontrolled component | كائن غير مضبوط |
+| component | مكوّن |
+| controlled component | مكوّن مضبوط |
+| uncontrolled component | مكوّن غير مضبوط |
 | debugging | عملية تنقيح الأخطاء |
 | function | دالة |
 | arrow function | دالة سهمية |
-| function component | كائن دالة |
-| class component | كائن صنف |
+| function component | مكوّن دالة |
+| class component | مكوّن صنف |
 | key | مفتاح |
 | library | مكتبة |
 | lowercase | احرف صغيرة |
@@ -43,7 +43,7 @@ Suggestion on words and terms:
 | server-side | جهة الخادم |
 | client | عميل |
 | client-side | جهة العميل |
-| high-order components | كائنات من المرتبة الأعلي |
+| high-order components | مكونات من المرتبة الأعلي |
 | container | حاوية |
 | helper function | دالة مساعِدة |
 | siblings | شقيق | 
