@@ -1,6 +1,6 @@
 # Style Guide
 
-* Check out [Universal Style Guide](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md)
+* Check out [Universal Style Guide](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md).
 * Leave code blocks untranslated -- It is usually OK to translate comments and strings inside them.
 * Links to references (MDN, Wikipedia) should point to the Arabic version if available.
 * Refer to `React` as `React`. No translation.
