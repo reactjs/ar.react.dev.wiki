@@ -18,7 +18,7 @@ Suggestion on words and terms:
 
 | Original word/term | Suggestion |
 | ------------------ | ---------- |
-| bug | erro |
+| bug | ? |
 | browser | متصفح |
 | class | صنف |
 | context | السياق |
