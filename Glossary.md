@@ -23,8 +23,8 @@ Suggestion on words and terms:
 | class | صنف |
 | context | السياق |
 | component | كائن |
-| controlled component | ? |
-| uncontrolled component | ? |
+| controlled component | كائن مضبوط |
+| uncontrolled component | كائن غير مضبوط |
 | debugging | عملية تنقيح الأخطاء |
 | function | دالة |
 | arrow function | دالة سهمية |
