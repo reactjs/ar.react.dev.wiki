@@ -56,6 +56,7 @@ Suggestion on words and terms:
 | passing | تمرير |
 | user | مستخدم |
 | form | استمارة |
+| declarative | تصريحيّة |
 
 
 
