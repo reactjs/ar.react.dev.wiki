@@ -57,6 +57,7 @@ Suggestion on words and terms:
 | user | مستخدم |
 | form | استمارة |
 | declarative | تصريحيّة |
+|||
 
 
 
