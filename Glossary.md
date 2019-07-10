@@ -57,9 +57,9 @@ Suggestion on words and terms:
 | user | مستخدم |
 | form | استمارة |
 | declarative | تصريحيّة |
-|Major|رئيسي|
-|Minor|ثانوي/فرعي|
-|Patch|رُقعة/تصحيح|
+| major |رئيسي|
+| minor |فرعي|
+| patch |رُقعة|
 
 
 # Content that doesn't need translation
