@@ -61,6 +61,7 @@ Suggestion on words and terms:
 | minor | فرعي |
 | patch | رُقعة |
 | fetch | جلب |
+| Style Guide | دليل التنسيق |
 
 
 # Content that doesn't need translation
