@@ -39,7 +39,7 @@ Suggestion on words and terms:
 | rendering | تصيير |
 | uppercase | احرف كبيرة |
 | assertion | تأكيد |
-| server | خادوم |
+| server | خادم / خادوم|
 | server-side | جهة الخادم |
 | client | عميل |
 | client-side | جهة العميل |
